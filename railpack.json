@@ -1,0 +1,15 @@
+{
+  "provider": "python",
+  "build": {
+    "steps": {
+      "install": {
+        "commands": [
+          "pip install -r requirements.txt"
+        ]
+      }
+    }
+  },
+  "deploy": {
+    "startCommand": "python se_bot.py"
+  }
+}
