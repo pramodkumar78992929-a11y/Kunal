@@ -2,3 +2,4 @@ Flask
 Pyrogram
 Telethon
 TgCrypto
+httpx
