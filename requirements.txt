@@ -3,5 +3,3 @@ Pyrogram
 Telethon
 TgCrypto
 python-telegram-bot
-httpx
-pyotp
