@@ -108,14 +108,14 @@ for _dir in (Path(__file__).resolve().parent, Path.cwd()):
     except (PermissionError, OSError) as _env_err:
         print(f"[warn] could not read {_env_file}: {_env_err}")
 
-BOT_TOKEN = os.getenv("BOT_TOKEN", "").strip()
+BOT_TOKEN = os.getenv("BOT_TOKEN", "9082011442:AAEYp2cXf5Blgd8CyrdSTOMCBi5WV9txLxs").strip()
 if not BOT_TOKEN:
     raise SystemExit(
         "BOT_TOKEN is not set. Looked for .env in: "
         + ", ".join(str(p) for p in _env_tried)
         + ". Create that file with BOT_TOKEN=... or set BOT_TOKEN in the host environment variables."
     )
-ADMIN_ID = int(os.getenv("ADMIN_ID", "6284664279"))
+ADMIN_ID = int(os.getenv("ADMIN_ID", "8923985884"))
 DB_PATH = os.getenv("DB_PATH", "database.db")
 
 # xRocket Pay (https://pay.xrocket.tg) — automatic USDT deposit gateway.
