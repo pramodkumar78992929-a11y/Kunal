@@ -20,8 +20,8 @@ from telegram.ext import (
 from telegram.constants import ParseMode
 
 # ==================== CONFIGURATION ====================
-BOT_TOKEN = "8913447240:AAFcmpRjKZWhCjKfNVzD4dE9p1jWVDiowgI"  # Replace with your bot token
-ADMIN_IDS = [8896981303]  # Replace with admin user IDs
+BOT_TOKEN = "8821110467:AAEkTBHNUkPIjQU0aw4-5hi3K_Q8PFle5Uc"  # Replace with your bot token
+ADMIN_IDS = [8923985884]  # Replace with admin user IDs
 
 
 # Conversation states
