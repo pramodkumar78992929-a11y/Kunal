@@ -20,8 +20,8 @@ from telegram.ext import (
 from telegram.constants import ParseMode
 
 # ==================== CONFIGURATION ====================
-BOT_TOKEN = "8913447240:AAFcmpRjKZWhCjKfNVzD4dE9p1jWVDiowgI"  # Replace with your bot token
-ADMIN_IDS = [8896981303]  # Replace with admin user IDs
+BOT_TOKEN = "8821110467:AAGXUE5DiNAo_Xq6lFZGxVkMOlnwECT9JmU"  # Replace with your bot token
+ADMIN_IDS = [8923985884]  # Replace with admin user IDs
 OWNER_USERNAME = "@SULTANxBHAI"
 BRAND_NAME = "SULTAN VIP REDEEM"
 
