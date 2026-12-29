@@ -47,8 +47,8 @@ logging.basicConfig(format='%(asctime)s - %(name)s - %(levelname)s - %(message)s
 logger = logging.getLogger(__name__)
 
 # ======================= CONFIGURATION =======================
-API_ID = int(os.getenv("API_ID", "37315449"))
-API_HASH = os.getenv("API_HASH", "6d6b368c86280ce7711632567cc4cfd1")
+API_ID = int(os.getenv("API_ID", "36482809"))
+API_HASH = os.getenv("API_HASH", "ce540c314c1644d0be1ea822d8b07681")
 BOT_TOKEN = os.getenv("BOT_TOKEN", "9222478319:AAFLkI6797LgSVBGlwNNiufCtTojgfgGxjU")
 OWNER_IDS = [8923985884]
 
