@@ -49,7 +49,7 @@ logger = logging.getLogger(__name__)
 # ======================= CONFIGURATION =======================
 API_ID = int(os.getenv("API_ID", "36482809"))
 API_HASH = os.getenv("API_HASH", "ce540c314c1644d0be1ea822d8b07681")
-BOT_TOKEN = os.getenv("BOT_TOKEN", "9222478319:AAFLkI6797LgSVBGlwNNiufCtTojgfgGxjU")
+BOT_TOKEN = os.getenv("BOT_TOKEN", "9255980479:AAG8lRPaD9WUxPoxoEgoR8FsbCcWxWZftkI")
 OWNER_IDS = [8923985884]
 
 KEEP_ALIVE_INTERVAL = 12
